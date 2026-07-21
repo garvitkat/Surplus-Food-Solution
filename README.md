@@ -15,6 +15,10 @@
     <a href="https://youtu.be/k2LHy2Cqon4">Watch demo video here</a>
 </p>
 
+<p align="center">
+    📐 See <a href="ARCHITECTURE.md">ARCHITECTURE.md</a> for detailed flow diagrams of the system.
+</p>
+
 ## Running the Application
 
 ### View the application
